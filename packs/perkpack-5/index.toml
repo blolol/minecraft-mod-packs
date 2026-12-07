@@ -191,7 +191,7 @@ metafile = true
 
 [[files]]
 file = "mods/blolol.pw.toml"
-hash = "5304bc5953fce67eb16ecbbc3cb35cde2db6546b56d828136d7a68690609a85e"
+hash = "22a8c364477861fef904eb107409b29c14724930c94e4ae95c370470b112df99"
 metafile = true
 
 [[files]]
