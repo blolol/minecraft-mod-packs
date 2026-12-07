@@ -1,0 +1,8 @@
+name = "blolol"
+filename = "blolol-neoforge-1.2.0+1.21.1.jar"
+side = "server"
+
+[download]
+url = "https://minecraft.s3.amazonaws.com/mods/1.21.1/blolol-neoforge-1.2.0%2B1.21.1.jar"
+hash-format = "sha256"
+hash = "4222f902a84bbc6d0d36e497f24e29dab885422a4c1c22d5c88b4a814e2a0ecc"

@@ -63,6 +63,11 @@ hash = "c4bdfed4ca4d49307ee50d3ba7fff3d2a6b134914f03b70e99369ed2996db70f"
 metafile = true
 
 [[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
+metafile = true
+
+[[files]]
 file = "mods/badpackets.pw.toml"
 hash = "e53392cab6393798f95c4ad012dcbd9a5a55d02ef2861ac0c23bee972686dddc"
 metafile = true
@@ -80,6 +85,11 @@ metafile = true
 [[files]]
 file = "mods/block-runner.pw.toml"
 hash = "05884675211a3b35feddbdef24e8da4d970954a21e5e5586a9bf5a97a1103033"
+metafile = true
+
+[[files]]
+file = "mods/blolol.pw.toml"
+hash = "5304bc5953fce67eb16ecbbc3cb35cde2db6546b56d828136d7a68690609a85e"
 metafile = true
 
 [[files]]
