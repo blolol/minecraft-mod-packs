@@ -11,6 +11,11 @@ hash = "3f529d5fd5e99dbcba1364cfc68eefc9235e6956dcd05f4c6554116f89d9c9c9"
 metafile = true
 
 [[files]]
+file = "mods/blolol.pw.toml"
+hash = "1dfdfcd45e19dba04f806f00a6b0f2772d16ed0774d5a34de74695886fb1e44b"
+metafile = true
+
+[[files]]
 file = "mods/bundle-upgrade.pw.toml"
 hash = "e1751ca704017ffb0153bb00b195c93b80226da7d1f196679fe720cd03f1bbe3"
 metafile = true
