@@ -1,8 +1,8 @@
 name = "blolol"
-filename = "blolol-fabric-1.2.0+26.3.jar"
+filename = "blolol-fabric-1.2.1+26.3.jar"
 side = "server"
 
 [download]
-url = "https://minecraft.s3.amazonaws.com/mods/26.3/blolol-fabric-1.2.0%2B26.3.jar"
+url = "https://minecraft.s3.amazonaws.com/mods/26.3/blolol-fabric-1.2.1%2B26.3.jar"
 hash-format = "sha256"
-hash = "647ef61cb158b8eb15a2170d9fc73c50f1e3b5d7a1ea267f0dc49d11fb1db929"
+hash = "4ac7cd66b8c9afc6c224c49c5fa378afe1682ea12ad471be81d3f62d604a7781"
