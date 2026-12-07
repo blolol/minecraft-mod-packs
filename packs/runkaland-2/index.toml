@@ -60,6 +60,11 @@ hash = "ff675667f4c6924a9eaebc42dc2df5306dc5e8b005e931d9d8b73cebad67d5eb"
 metafile = true
 
 [[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "1a23a853305b3f85d9441b3825fe616a92a4b198b059550ff9c6655f48127cc8"
+metafile = true
+
+[[files]]
 file = "mods/autorun.pw.toml"
 hash = "243708d08e319046febcae2381010761b30a5c742e27bb44d0ac2da63504b14d"
 metafile = true
@@ -107,6 +112,11 @@ metafile = true
 [[files]]
 file = "mods/bettergrassify.pw.toml"
 hash = "57791283291466d626b526aef786019522401efa5cea784a85c22e998463463c"
+metafile = true
+
+[[files]]
+file = "mods/blolol.pw.toml"
+hash = "fb03e7cd56f46e77620c1086fda70d7809b414dddd8e31f71faeb7f9b21eb145"
 metafile = true
 
 [[files]]
@@ -246,7 +256,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "249b9a3bfcb8a23719e656abb121094e63c6d88eeab08f2fbd8ae569948d5303"
+hash = "dc58c1bbf0b6344f84dcd6f57cd67d61e0eaec018e5492ef93b858dfdbcd4324"
 metafile = true
 
 [[files]]

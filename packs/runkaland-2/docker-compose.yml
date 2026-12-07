@@ -17,7 +17,7 @@ services:
       - "./tmp/server:/data"
     environment:
       EULA: TRUE
-      FABRIC_LOADER_VERSION: "0.20.0"
+      FABRIC_LOADER_VERSION: "0.20.1"
       MEMORY: "4G"
       MODE: creative
       MOTD: "Runkaland 2 development server"
